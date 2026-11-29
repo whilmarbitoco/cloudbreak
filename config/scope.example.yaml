@@ -1,0 +1,4 @@
+# Fill these values only from the competition's written scope/rules.
+account_id: "REPLACE_WITH_COMPETITION_ACCOUNT_ID"
+regions:
+  - us-east-1
